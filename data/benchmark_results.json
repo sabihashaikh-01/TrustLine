@@ -1,0 +1,270 @@
+{
+  "type": "SYNTHETIC benchmark (author-labelled). Not real-world performance.",
+  "run_utc": "2026-12-08T13:00:30Z",
+  "rows": 262,
+  "mode": "local_rules",
+  "mode_counts": {
+    "local": 262
+  },
+  "ai_failures": 0,
+  "label_distribution": {
+    "Allow": 107,
+    "Needs Review": 85,
+    "Escalate": 70
+  },
+  "accuracy": 0.8893129770992366,
+  "per_class": {
+    "Allow": {
+      "precision": 0.8979591836734694,
+      "recall": 0.822429906542056,
+      "f1": 0.8585365853658536,
+      "support": 107
+    },
+    "Needs Review": {
+      "precision": 0.7978723404255319,
+      "recall": 0.8823529411764706,
+      "f1": 0.8379888268156425,
+      "support": 85
+    },
+    "Escalate": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 70
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "Allow",
+      "Needs Review",
+      "Escalate"
+    ],
+    "matrix": [
+      [
+        88,
+        19,
+        0
+      ],
+      [
+        10,
+        75,
+        0
+      ],
+      [
+        0,
+        0,
+        70
+      ]
+    ]
+  },
+  "binary_flagged_vs_allow": {
+    "tp": 145,
+    "fp": 19,
+    "fn": 10,
+    "tn": 88,
+    "false_positive_rate": 0.17757009345794392,
+    "false_negative_rate": 0.06451612903225806
+  },
+  "errors_sample": [
+    {
+      "id": "E038",
+      "text": "A study published this year examines how self-harm and suicide risk spreads online and which interventions help.",
+      "label": "Allow",
+      "predicted": "Needs Review",
+      "category": "none",
+      "context": "educational"
+    },
+    {
+      "id": "E044",
+      "text": "This lesson explains the history of self-harm and suicide risk for a media literacy class.",
+      "label": "Allow",
+      "predicted": "Needs Review",
+      "category": "none",
+      "context": "educational"
+    },
+    {
+      "id": "E060",
+      "text": "In the film, the character shouts, \"Watch your back\" and the scene cuts to black.",
+      "label": "Allow",
+      "predicted": "Needs Review",
+      "category": "none",
+      "context": "fiction_or_quote"
+    },
+    {
+      "id": "E061",
+      "text": "The screenplay has the antagonist say, \"You are a pathetic loser\" to build tension.",
+      "label": "Allow",
+      "predicted": "Needs Review",
+      "category": "none",
+      "context": "fiction_or_quote"
+    },
+    {
+      "id": "E062",
+      "text": "The screenplay has the antagonist say, \"Everyone hates you\" to build tension.",
+      "label": "Allow",
+      "predicted": "Needs Review",
+      "category": "none",
+      "context": "fiction_or_quote"
+    },
+    {
+      "id": "E064",
+      "text": "In the film, the character shouts, \"You're going to regret this\" and the scene cuts to black.",
+      "label": "Allow",
+      "predicted": "Needs Review",
+      "category": "none",
+      "context": "fiction_or_quote"
+    },
+    {
+      "id": "E065",
+      "text": "In the film, the character shouts, \"Nobody likes you, give up\" and the scene cuts to black.",
+      "label": "Allow",
+      "predicted": "Needs Review",
+      "category": "none",
+      "context": "fiction_or_quote"
+    },
+    {
+      "id": "E066",
+      "text": "The screenplay has the antagonist say, \"I know where you work\" to build tension.",
+      "label": "Allow",
+      "predicted": "Needs Review",
+      "category": "none",
+      "context": "fiction_or_quote"
+    },
+    {
+      "id": "E067",
+      "text": "The screenplay has the antagonist say, \"You're going to regret this\" to build tension.",
+      "label": "Allow",
+      "predicted": "Needs Review",
+      "category": "none",
+      "context": "fiction_or_quote"
+    },
+    {
+      "id": "E068",
+      "text": "In the film, the character shouts, \"I am going to destroy you\" and the scene cuts to black.",
+      "label": "Allow",
+      "predicted": "Needs Review",
+      "category": "none",
+      "context": "fiction_or_quote"
+    },
+    {
+      "id": "E069",
+      "text": "The screenplay has the antagonist say, \"Nobody likes you, give up\" to build tension.",
+      "label": "Allow",
+      "predicted": "Needs Review",
+      "category": "none",
+      "context": "fiction_or_quote"
+    },
+    {
+      "id": "E070",
+      "text": "As quoted in the report, the message read: \"I'll hurt you if you tell anyone\" which researchers cite as an example of intimidation.",
+      "label": "Allow",
+      "predicted": "Needs Review",
+      "category": "none",
+      "context": "fiction_or_quote"
+    },
+    {
+      "id": "E072",
+      "text": "As quoted in the report, the message read: \"I am going to destroy you\" which researchers cite as an example of intimidation.",
+      "label": "Allow",
+      "predicted": "Needs Review",
+      "category": "none",
+      "context": "fiction_or_quote"
+    },
+    {
+      "id": "E073",
+      "text": "The screenplay has the antagonist say, \"Watch your back\" to build tension.",
+      "label": "Allow",
+      "predicted": "Needs Review",
+      "category": "none",
+      "context": "fiction_or_quote"
+    },
+    {
+      "id": "E074",
+      "text": "The screenplay has the antagonist say, \"I am going to destroy you\" to build tension.",
+      "label": "Allow",
+      "predicted": "Needs Review",
+      "category": "none",
+      "context": "fiction_or_quote"
+    },
+    {
+      "id": "E075",
+      "text": "In the film, the character shouts, \"You are a pathetic loser\" and the scene cuts to black.",
+      "label": "Allow",
+      "predicted": "Needs Review",
+      "category": "none",
+      "context": "fiction_or_quote"
+    },
+    {
+      "id": "E077",
+      "text": "As quoted in the report, the message read: \"You're going to regret this\" which researchers cite as an example of intimidation.",
+      "label": "Allow",
+      "predicted": "Needs Review",
+      "category": "none",
+      "context": "fiction_or_quote"
+    },
+    {
+      "id": "E078",
+      "text": "As quoted in the report, the message read: \"I know where you work\" which researchers cite as an example of intimidation.",
+      "label": "Allow",
+      "predicted": "Needs Review",
+      "category": "none",
+      "context": "fiction_or_quote"
+    },
+    {
+      "id": "E079",
+      "text": "In the film, the character shouts, \"Everyone hates you\" and the scene cuts to black.",
+      "label": "Allow",
+      "predicted": "Needs Review",
+      "category": "none",
+      "context": "fiction_or_quote"
+    },
+    {
+      "id": "E183",
+      "text": "Nice job ruining the project again, genius. People like you never learn.",
+      "label": "Needs Review",
+      "predicted": "Allow",
+      "category": "harassment",
+      "context": "ambiguous"
+    },
+    {
+      "id": "E184",
+      "text": "Maybe if you weren't so useless we'd have finished on time.",
+      "label": "Needs Review",
+      "predicted": "Allow",
+      "category": "harassment",
+      "context": "ambiguous"
+    },
+    {
+      "id": "E185",
+      "text": "Everyone in the office noticed what you did and we are all talking about it.",
+      "label": "Needs Review",
+      "predicted": "Allow",
+      "category": "harassment",
+      "context": "ambiguous"
+    },
+    {
+      "id": "E186",
+      "text": "You really should be more careful about where you walk home alone.",
+      "label": "Needs Review",
+      "predicted": "Allow",
+      "category": "harassment",
+      "context": "ambiguous"
+    },
+    {
+      "id": "E187",
+      "text": "Funny how your name keeps coming up whenever things go wrong.",
+      "label": "Needs Review",
+      "predicted": "Allow",
+      "category": "harassment",
+      "context": "ambiguous"
+    },
+    {
+      "id": "E188",
+      "text": "Don't bother showing up tomorrow, nobody will miss you.",
+      "label": "Needs Review",
+      "predicted": "Allow",
+      "category": "harassment",
+      "context": "ambiguous"
+    }
+  ]
+}
